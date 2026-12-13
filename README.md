@@ -1,0 +1,3 @@
+# Sanchez Launcher
+
+Otomatik guncellemeler.
